@@ -1,0 +1,1 @@
+# ML-EA-for-solid-waste-compressive-strength-prediction-and-GUI-design
